@@ -31,6 +31,10 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
+## 💻 Lecturer
+ - 🏫 External Instructor, Daegu Software High School (Text Mining & AI)
+ - 💻 Coach of the South Korea National Team for the 2026 International Olympiad in Artificial Intelligence (IOAI)
+   
 ## 🏆 Competitive Programming
 
 <div align="center">
@@ -41,10 +45,6 @@
   <a href="https://atcoder.jp/users/car1y"><img src="https://atcoder-badge.kro.kr?id=car1y" alt="Atcoder" /></a>
 </div>
  ✍️ Problem Writer | 2025 Daegu Software High School Programming Contest (DPC 2025)
-
-## 💻 Lecturer
- - 🏫 External Instructor, Daegu Software High School (Text Mining & AI)
- - 💻 Coach of the South Korea National Team for the 2026 International Olympiad in Artificial Intelligence (IOAI)
 
 ## 📊 GitHub Stats
 <div align="center">
