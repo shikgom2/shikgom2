@@ -39,8 +39,6 @@
 
 <div align="center">
   <a href="https://solved.ac/ylrac"><img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=ylrac" alt="solved.ac" /></a>
-  <br/><br/>
-  <a href="https://codeforces.com/profile/CARLY"><img src="https://cf.leed.at?id=CARLY" alt="CodeForces" /></a>
   &nbsp;
   <a href="https://atcoder.jp/users/car1y"><img src="https://atcoder-badge.kro.kr?id=car1y" alt="Atcoder" /></a>
 </div>
